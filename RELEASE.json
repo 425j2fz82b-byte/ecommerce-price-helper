@@ -1,0 +1,21 @@
+{
+  "product": "ecommerce-price-helper",
+  "version": "0.4.19",
+  "asset": "ecommerce-price-helper-0.4.19.zip",
+  "sha256": "872fbf4b7f599451e7207c11d0aa52b0c9d5e9735021b8afb02930e08e11413b",
+  "size": 82427,
+  "defaults": "empty; platforms disabled",
+  "containsUserData": false,
+  "repositoryRole": "documentation and plugin downloads; no development workspace",
+  "license": "personal-use; no open-source license granted",
+  "authorization": {
+    "scope": "package",
+    "preinstalled": true,
+    "packageId": "eph-6462c2fa18759ce65587e1a3",
+    "notBefore": "2026-11-25T00:00:00+08:00",
+    "expiresAt": "2027-05-25T00:00:00+08:00",
+    "firstRunReset": false,
+    "remoteRevocation": false,
+    "hardwareBound": false
+  }
+}
